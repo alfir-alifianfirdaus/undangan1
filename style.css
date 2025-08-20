@@ -1,0 +1,79 @@
+/* Umum */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fdfdfd;
+  color: #333;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  margin: 10px 0;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url('https://i.ibb.co/sRHkJzL/elegant-bg.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  position: relative;
+}
+
+.hero .overlay {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 90%;
+}
+
+.hero h2 {
+  font-size: 24px;
+  color: #f9d342;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #f9d342;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #e6c200;
+}
+
+/* Isi Undangan */
+.intro {
+  padding: 30px 15px;
+}
+
+.event {
+  padding: 20px;
+}
+
+.event .card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.closing {
+  padding: 30px 15px;
+  background: #f9f9f9;
+}
